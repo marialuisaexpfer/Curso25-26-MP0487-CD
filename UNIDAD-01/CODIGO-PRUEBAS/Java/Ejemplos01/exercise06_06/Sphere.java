@@ -3,11 +3,12 @@
 import java.util.Scanner;
 
 public class Sphere {
+   //probando cambios para la nueva rama de nueva funcionalidad
    // obtain radius from user and display volume of sphere
    public static void main(String[] args) {
       Scanner input = new Scanner(System.in);
 
-      System.out.print("Enter radius of sphere: ");
+      System.out.print("Configura git desde línea de comandos para usar tus datos de desarrolladora/desarrollador en las siguientes tareas. Además queremos que por defecto la rama “master” se llame “main”. Deben aparecer los comandos que ejecutas y que funcionan correctamente.Enter radius of sphere: ");
       double radius = input.nextDouble();
 
       System.out.printf("Volume is %f%n", sphereVolume(radius));
